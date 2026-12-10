@@ -1,0 +1,3 @@
+D:/All programing apps/Code projects/Communty_Food_Bank_Project(without donation date )/cmake-build-debug/CMakeFiles/Community_Food_Bank.dir
+D:/All programing apps/Code projects/Communty_Food_Bank_Project(without donation date )/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/All programing apps/Code projects/Communty_Food_Bank_Project(without donation date )/cmake-build-debug/CMakeFiles/rebuild_cache.dir
