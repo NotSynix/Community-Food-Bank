@@ -71,6 +71,11 @@ Stack.h          distribution history
 CMakeLists.txt   build file
 ```
 
+## Code Diagram
+
+<img width="3104" height="2000" alt="moamen-ai-community-food-bank-diagram" src="https://github.com/user-attachments/assets/b08dc695-828d-43a1-bbc9-661b67f6e43c" />
+
+
 ## Known limitations
 
 - Dates are not checked for leap years or for being in the past, and the minimum year is fixed at 2026.
