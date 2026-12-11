@@ -215,24 +215,6 @@ void printBatch(node *p)
     }
 }
 
-/*
-// show all details of one batch
-void printBatch(node *p)
-{
-    cout << "\n--- Batch " << p->batchID << " ---\n";
-    cout << "Food: " << p->foodName << endl;
-    cout << "Quantity: " << p->quantity << endl;
-    cout << "Expiry: " << p->expirydate.day << "/" << p->expirydate.month << "/" << p->expirydate.year << endl;
-    if (p->taken)
-    {
-        cout << "Status: TAKEN\n";
-        cout << "Taken by: " << p->takerName << endl;
-        cout << "Family members: " << p->familySize << endl;
-    }
-    else cout << "Status: Available\n";
-}
-*/
-
 // show every batch
 void printAllBatches()
 {
